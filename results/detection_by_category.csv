@@ -1,0 +1,13 @@
+,PCA (baseline),PCA (baseline),Isolation Forest,Isolation Forest,Autoencoder,Autoencoder
+,detection_rate,n,detection_rate,n,detection_rate,n
+cat,,,,,,
+Analysis,0.91,677,0.904,677,0.923,677
+Backdoor,0.911,583,0.899,583,0.925,583
+DoS,0.726,4089,0.715,4089,0.841,4089
+Exploits,0.41,11132,0.355,11132,0.703,11132
+Fuzzers,0.391,6062,0.29,6062,0.385,6062
+Generic,0.949,18871,0.97,18871,0.983,18871
+Normal,0.109,37000,0.121,37000,0.108,37000
+Reconnaissance,0.161,3496,0.094,3496,0.183,3496
+Shellcode,0.0,378,0.003,378,0.024,378
+Worms,0.159,44,0.159,44,0.5,44

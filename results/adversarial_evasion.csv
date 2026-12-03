@@ -1,0 +1,19 @@
+model,eps,detection_rate
+PCA (baseline),0.0,0.644375
+Isolation Forest,0.0,0.6185
+Autoencoder,0.0,0.743375
+PCA (baseline),0.2,0.712875
+Isolation Forest,0.2,0.675125
+Autoencoder,0.2,0.79925
+PCA (baseline),0.4,0.72
+Isolation Forest,0.4,0.67125
+Autoencoder,0.4,0.819
+PCA (baseline),0.6,0.72575
+Isolation Forest,0.6,0.669
+Autoencoder,0.6,0.911
+PCA (baseline),0.8,0.7365
+Isolation Forest,0.8,0.667375
+Autoencoder,0.8,0.948
+PCA (baseline),1.0,0.747875
+Isolation Forest,1.0,0.6695
+Autoencoder,1.0,0.95675
